@@ -8,7 +8,7 @@ Selviytymiskori on Reactilla ja Vitellä toteutettu maksuton ostoslistasovellus,
 
 - **Visuaalinen etusivu** – tumma, selviytymisteemainen käyttöliittymä.
 - **Ostosten hallinta** – lisää tuotteita listalle ja merkitse ne ostetuiksi.
-- **Tuotteiden poistaminen** – ostamattoman tuotteen voi poistaa listalta.
+- **Tuotteiden poistaminen** – yksittäisen tuotteen voi poistaa listalta, myös korissa olevan.
 - **Edistymisen seuranta** – näe ostettujen ja vielä hankittavien tuotteiden määrä.
 - **Automaattinen tallennus** – ostoslista tallentuu selaimen paikalliseen `localStorage`-tallennustilaan.
 - **Responsiivinen käyttöliittymä** – käyttöliittymä mukautuu tietokoneille ja mobiililaitteille.

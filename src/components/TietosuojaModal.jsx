@@ -71,8 +71,12 @@ function TietosuojaModal({ onSulje }) {
           <p>
             Tietosuojaa koskevissa kysymyksissä voit ottaa yhteyttä:
             {' '}
-            <a href="mailto:jaricode@elisanet.fi">
-              jaricode@elisanet.fi
+            <a
+              href="https://jaricode.fi/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              jaricode.fi
             </a>
           </p>
 
@@ -109,7 +113,7 @@ function TietosuojaModal({ onSulje }) {
           </p>
 
           <p>
-            <strong>Viimeksi päivitetty:</strong> 18.10.2026
+            <strong>Viimeksi päivitetty:</strong> 25.12.2026
           </p>
         </div>
 

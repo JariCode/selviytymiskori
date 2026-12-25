@@ -987,6 +987,15 @@ main {
   line-height: 1.85;
 }
 
+.modal-sisalto a {
+  color: var(--vihrea);
+}
+
+.modal-sisalto a:focus-visible {
+  outline: 2px solid var(--vihrea);
+  outline-offset: 4px;
+}
+
 .modal-valmis {
   width: 100%;
   margin-top: 14px;
